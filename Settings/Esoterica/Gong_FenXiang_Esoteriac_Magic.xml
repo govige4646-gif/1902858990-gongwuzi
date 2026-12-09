@@ -1,0 +1,214 @@
+﻿<Esotericas><List>
+	<Esoterica Name="Gong_FenXiang_Esoterica_01">
+		<DisplayName>焚香唤火诀</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>唤火诀乃焚香谷无上天书。焚香弟子，皆以能够驱役八荒玄火龙为最终目标。无论修为如何，焚香弟子皆期待终有一天，火龙能自其掌中浮现。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]提高灵气上限\n灵气回复\n提高潜力[/color][/size]</EffectDesc>
+		<Modifier>Gong_FenXiang_Esoterica_01</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_FenXiang_Esoterica_02">
+		<DisplayName>化火为剑</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>焚香谷擅长操纵火灵之力，一旦调动穴脉之中的烈阳真气，便立即火御万物。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]提高御剑速度\n提高历练速度\n[/color][/size]</EffectDesc>
+		<Modifier>Gong_FenXiang_Esoterica_02</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="Gong_FenXiang_Esoterica_03">
+		<DisplayName>业火燃魂</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>焚香玉册所载：业火燃魂，以真气融之，从而增强法术。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法术伤害[/color][/size]</EffectDesc>
+		<Modifier>Gong_FenXiang_Esoterica_03</Modifier>
+		<Skills>
+			<li>Gong_FenXiang_DamageSkill</li>
+		</Skills>
+	</Esoterica>
+
+	<Esoterica Name="Gong_FenXiang_Esoterica_FabaoMake">
+		<DisplayName>炼火决</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_peifang</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>焚香玉册所载：以火炼万物，万物生火</Desc>
+		<GodSoulCount>8</GodSoulCount>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<EffectDesc>[size=10][color=#D06508]提高精元转化\n提高基础心境[/color][/size]</EffectDesc>
+		<Modifier>Gong_FenXiang_Esoterica_FabaoMake</Modifier>
+		<Spells>
+			<li>Spell_FabaoMake_SuccessRateAddV</li>
+			<li>Spell_FabaoMake_LingInheritRateAddV</li>
+		</Spells>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_FenXiang_Esoterica_DanMake">
+		<DisplayName>烈焰炙天</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_liandan</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>修炼烈火法门，为防自身静脉为阳气反噬，有两种绝学，其一为锢锁心脉，其二为疏导阳气，使其散发体外。烈炎炙天心法即为后者。</Desc>
+		<GodSoulCount>8</GodSoulCount>
+		<GLevel>God</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]提高寿命\n提高温度忍耐\n解锁丹方[/color][/size]</EffectDesc>
+		<EffectDesc></EffectDesc>
+		<Dans>
+			<li>BasePracticeDrug</li>
+			<li>Dan_CureFiveElementDamage</li>
+			<li>Dan_Restore</li>
+			<li>Dan_Happiness</li>
+			<li>Dan_NoHunger</li>
+			<li>Dan_CalmDown</li>
+			<li>Dan_CureJinDamage</li>
+			<li>Dan_CureMuDamage</li>
+			<li>Dan_CureShuiDamage</li>
+			<li>Dan_CureHuoDamage</li>
+			<li>Dan_CureTuDamage</li>
+			<li>Dan_Ling2</li>
+			<li>Dan_PracticeRate</li>
+			<li>Dan_PracticeSpeed</li>
+			<li>Dan_HundredRefine</li>
+			<li>Dan_IncreaseLife1</li>
+			<li>Dan_IncreaseLife2</li>
+			<li>Dan_JingYuan3</li>
+			<li>Dan_Ling3</li>
+		</Dans>
+		<Spells>
+			<li>Spell_DanMake_SuccessRateAddV</li>
+			<li>Spell_DanMake_YieldAddP</li>
+		</Spells>
+		<Modifier>Gong_FenXiang_Esoterica_DanMake</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="Gong_FenXiang_FightSkill_Jin">
+		<DisplayName>以火御器</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_FenXiang_FabaoSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_FenXiang_FightSkill_Shui">
+		<DisplayName>回复灵气</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_FenXiang_HealthSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_FenXiang_FightSkill_Huo">
+		<DisplayName>三味真火</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Huo</Element>
+		<Type>None</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_FenXiang_SkillSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_FenXiang_FightSkill_Tu">
+		<DisplayName>真火护体</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Tu</Element>
+		<Type>None</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_FenXiang_SheildSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_FenXiang_FightSkill_None">
+		<DisplayName>八荒玄火阵</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>Chaos</Element>
+		<Type>None</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]召唤八荒火龙同时攻击多个目标[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_FenXiang_DamageSkill2</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_FenXiang_Esoterica_Mu">
+		<DisplayName>狱火焚心</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>炼心，炼骨，炼体，炼气</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Mu</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高所有技能极限上限20[/color][/size]</EffectDesc>
+		<Modifier>Gong_FenXiang_Esoterica_Mu</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="Gong_FenXiang_Esoterica_Huo">
+		<DisplayName>焚天仙火</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>焚香唤火诀天书炼化仙火</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Huo</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508][/color][/size]</EffectDesc>
+		<Modifier>Gong_FenXiang_Esoterica_Huo</Modifier>	
+	</Esoterica>
+</List></Esotericas>

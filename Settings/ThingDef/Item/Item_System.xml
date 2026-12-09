@@ -1,0 +1,31 @@
+<ThingDefs><List>
+	<!--system下的item名称不能随意更改-->
+	<ThingDef Type="Item" Name="Item_ZhuXianHeZi" Parent="MaterialBase">
+		<ThingName>诛仙盒子</ThingName>
+		<MaxStack>1</MaxStack>
+		<TexPath>res\Sprs\object\object_shixiazi01</TexPath>
+		<Desc>神奇的功法盒子，几率获得功法</Desc>	
+		<Beauty>12</Beauty>	
+		<Rate>12</Rate>
+		<ElementKind>None</ElementKind>
+		<Tags>
+			<Tag Name="_StoneBox" Level="1"/>
+		</Tags>
+		<Flammability>
+			<Flammability>0</Flammability>
+		</Flammability>
+		<Item Lable="Other">		
+		<BeMade>
+			<WorkToMake>1</WorkToMake>
+			<CostItems>
+				<Item name = "Item_LingStone" count = "1"/>
+			</CostItems>
+		</BeMade> 
+			<FabaoSuffix>匣</FabaoSuffix>			
+		</Item>
+		<StoryBnts>
+			<li Name="打开" Desc="试着打开这个盒子" Story="Story_Item_ZhuXianHeZi" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+		</StoryBnts>
+	</ThingDef>
+	
+</List></ThingDefs>

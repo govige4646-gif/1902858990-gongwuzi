@@ -1,0 +1,41 @@
+﻿<Esotericas><List>
+	
+	<Esoterica Name="DFBRZJ_God2_Zhen">
+		<DisplayName>在世真佛</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<GLevel>God2</GLevel>
+		<Desc>既度天劫，洞彻天道。化身此天地一尊太古真佛。</Desc>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]提高阵法极限技能等级\n提高阵法负荷能力\n提高阵法规模承载量[/color][/size]</EffectDesc>
+		<Modifier>XXZS_Zhen</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="DFBRZJ_God2_Shen">
+		<DisplayName>普度众生</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<GLevel>God2</GLevel>
+		<Desc>既度天劫，洞彻天道。我不入地狱.谁入地狱。</Desc>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]提高分神能力，增加二十条分神[/color][/size]</EffectDesc>
+		<GodSoulCount>20</GodSoulCount>
+	</Esoterica>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+</List></Esotericas>

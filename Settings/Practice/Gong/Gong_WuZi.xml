@@ -1,0 +1,254 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_WuZi_Jin">  
+		<DisplayName>无字天书</DisplayName>
+		<Desc>都说了无字，要什么介绍</Desc>
+		<SelectDesc>无字天书看的懂你就修，看不懂呵呵</SelectDesc>
+		<FiveBaseNeed>4,4,4,4,4</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>Jin</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Hide>2</Hide>
+		<Stages>
+
+			<Stage Name="Stage1" Level="1">
+				<DisplayName>练气期</DisplayName>
+				<Desc></Desc>
+				<Value>8000</Value>
+				<Necks>
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>练气初期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>练气中期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>练气后期</DisplayName>
+						<Desc/>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<ItemCost>
+						</ItemCost>
+					</Neck>
+				</Necks>
+			</Stage>	
+
+			<Stage Name="Stage2" Level="3">
+				<DisplayName>练气期</DisplayName>
+				<Desc></Desc>
+				<Value>20000</Value>
+				<Necks>
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>练气小成</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Physique_1_1_10</SuccessChange>
+						<FailedChangeAdd>Physique_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>练气大成</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Physique_1_1_10</SuccessChange>
+						<FailedChangeAdd>Physique_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>练气圆满</DisplayName>
+						<Desc/>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Qi</AddModifier>
+						<ItemCost>
+						</ItemCost>
+					</Neck>
+				</Necks>
+			</Stage>	
+
+			<Stage Name="Stage3" Level="6">
+				<DisplayName>结丹期</DisplayName>
+				<Desc></Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>结丹初期</DisplayName>
+						<Desc>[color=#D06508]\\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Charisma_1_1_10</SuccessChange>
+						<FailedChangeAdd>Charisma_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>结丹中期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Charisma_1_1_10</SuccessChange>
+						<FailedChangeAdd>Charisma_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>结丹后期</DisplayName>
+						<Desc/>
+						<AddModifier>Gong_Gold</AddModifier>
+						<ItemCost>
+						</ItemCost>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage4" Level="9">
+				<DisplayName>金丹期</DisplayName>
+				<Desc></Desc>
+				<Value>500000</Value>
+				<Necks>
+					
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>金丹初期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Intelligence_1_1_10</SuccessChange>
+						<FailedChangeAdd>Intelligence_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>金丹中期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Intelligence_1_1_10</SuccessChange>
+						<FailedChangeAdd>Intelligence_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>金丹后期</DisplayName>
+						<Desc/>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Thunder1</AddModifier>
+						<ItemCost>
+						</ItemCost>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage5" Level="11">
+				<DisplayName>元神期</DisplayName>
+				<Desc></Desc>
+				<Value>2000000</Value>
+				<Necks>
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>元神初期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Luck_1_1_10</SuccessChange>
+						<FailedChangeAdd>Luck_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>元神中期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Luck_1_1_10</SuccessChange>
+						<FailedChangeAdd>Luck_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>元神后期</DisplayName>
+						<Desc/>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Thunder2</AddModifier>
+						<ItemCost>
+						</ItemCost>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage6" Level="11">
+				<DisplayName>化神期</DisplayName>
+				<Desc></Desc>
+				<Value>4000000</Value>
+				<Necks>
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>化神初期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Luck_1_1_10</SuccessChange>
+						<FailedChangeAdd>Luck_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>化神中期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Luck_1_1_10</SuccessChange>
+						<FailedChangeAdd>Luck_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>化神后期</DisplayName>
+						<Desc/>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Thunder2</AddModifier>
+						<ItemCost>
+						</ItemCost>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage7" Level="11">
+				<DisplayName>大乘期</DisplayName>
+				<Desc></Desc>
+				<Value>6000000</Value>
+				<Necks>
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>大乘初期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Luck_1_1_10</SuccessChange>
+						<FailedChangeAdd>Luck_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>大乘中期</DisplayName>
+						<Desc>[color=#D06508]\n\n[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Luck_1_1_10</SuccessChange>
+						<FailedChangeAdd>Luck_1_1_10</FailedChangeAdd>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>大乘后期</DisplayName>
+						<Desc/>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Thunder2</AddModifier>
+						<ItemCost>
+						</ItemCost>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage8" Level="12">
+				<DisplayName>渡劫期</DisplayName>
+				<Desc></Desc>
+				<Value>10000000</Value>
+				<Necks>
+					<Neck Location="1" Kind="God">
+						<DisplayName>飞升</DisplayName>
+						<Desc/>
+						<NeckCountdown>60000</NeckCountdown>
+						<!--<NeckCountdown>60000</NeckCountdown>-->
+						<ThunderValue>500000</ThunderValue>
+						<AddModifier>Gong_Thunder3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+		</Stages>
+	</Gong>
+</List></Gongs>

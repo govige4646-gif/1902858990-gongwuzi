@@ -1,0 +1,213 @@
+<ModifierDefs><List>
+	
+	<!-- ==========================技能1========================== -->
+	
+	<Modifier Name="Gong_DFBRZJ_1A" Type="Normal">
+		<DisplayName>悲华经</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>-1,-1,-1,-1,-1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="-10"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="Gong_DFBRZJ_1B" Type="Normal">
+		<DisplayName>悲华经一层</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1.5,1.5,1.5,1.5,1.5</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="PotentialOfBasepracticeAddValue" AddV="2"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="Gong_DFBRZJ_1C" Type="Normal">
+		<DisplayName>悲华经二层</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="20"/>
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="1"/>
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="1"/>
+		</Properties>
+	</Modifier>
+	
+	<!-- ==========================技能2========================== -->
+	
+	<Modifier Name="Gong_DFBRZJ_2A" Type="Normal">
+		<DisplayName>无量寿经</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>-1,-1,-1,-1,-1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="-20"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="Gong_DFBRZJ_2B" Type="Normal">
+		<DisplayName>无量寿经一层</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1.5,1.5,1.5,1.5,1.5</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="20"/>
+			<li Name="NpcLingMaxValue" AddV="1000"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="Gong_DFBRZJ_2C" Type="Normal">
+		<DisplayName>无量寿经二层</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="30"/>
+			<li Name="NpcFight_FabaoCoolDownAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="1"/>
+		</Properties>
+	</Modifier>
+	
+	<!-- ==========================技能3========================== -->
+	
+	<Modifier Name="Gong_DFBRZJ_3A" Type="Normal">
+		<DisplayName>金刚般若波罗蜜多经</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>-1,-1,-1,-1,-1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="-30"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="Gong_DFBRZJ_3B" Type="Normal">
+		<DisplayName>金刚经一成</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1.5,1.5,1.5,1.5,1.5</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="40"/>
+			<li Name="MaxAge" AddV="600"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="Gong_DFBRZJ_3C" Type="Normal">
+		<DisplayName>金刚经二成</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="30"/>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddP="1"/>
+		</Properties>
+	</Modifier>
+	
+	<!-- ==========================技能4========================== -->
+	
+	<Modifier Name="Gong_DFBRZJ_4A" Type="Normal">
+		<DisplayName>妙法莲华经</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>-1,-1,-1,-1,-1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="-40"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="Gong_DFBRZJ_4B" Type="Normal">
+		<DisplayName>妙法莲华经一层</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1.5,1.5,1.5,1.5,1.5</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="80"/>
+			<li Name="NpcFight_SpellCoolDownAddP" AddP="-0.45"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="-0.45"/>
+			<li Name="NpcFight_SpellCastTimeAddP" AddP="-0.45"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="Gong_DFBRZJ_4C" Type="Normal">
+		<DisplayName>妙法莲华经二层</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="50"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="120"/>
+		</Properties>
+		<Skills>
+			<li Name="FightSkill" LevelOver="5"/>
+			<li Name="Fabao" LevelOver="15"/>
+		</Skills>
+	</Modifier>
+	
+	<!-- ==========================技能5========================== -->
+	
+	<Modifier Name="Gong_DFBRZJ_5A" Type="Normal">
+		<DisplayName>佛母大孔雀明王经</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="-10"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="Gong_DFBRZJ_5B" Type="Normal">
+		<DisplayName>明王心经</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>
+		</Properties>
+	</Modifier>
+	
+	<!-- ==========================技能6========================== -->
+	
+	<Modifier Name="Gong_DFBRZJ_6A" Type="Normal">
+		<DisplayName>大梵般若咒</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="-10"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="Gong_DFBRZJ_6B" Type="Normal">
+		<DisplayName>大自在</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="10"/>
+		</Properties>
+	</Modifier>
+	
+	<!-- ==========================分割线========================== -->
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+</List></ModifierDefs>

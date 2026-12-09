@@ -1,0 +1,23 @@
+<ModifierDefs><List>
+	<Modifier Name="Dan_shenxiandan" Type="Normal">
+		<DisplayName>神仙丹</DisplayName>
+		<Desc>天帝宝库珍藏丹药，减少100天谴，没有耐药性。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="GodPenaltyAddV" AddV="-100"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Dan_shenxiandan2" Type="Normal">
+		<DisplayName>魔神丹</DisplayName>
+		<Desc>天帝宝库珍藏丹药，减少100天谴，没有耐药性。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="AbilityLvAddV" AddV="-50"/>
+		</Properties>
+	</Modifier> 
+</List></ModifierDefs>

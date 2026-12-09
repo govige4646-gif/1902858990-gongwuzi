@@ -1,0 +1,217 @@
+<Esotericas><List>
+	
+	<!-- ==========================技能1========================== -->
+	
+	<Esoterica Name="Gong_DFBRZJ_1A">
+		<DisplayName>悲华经</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc>悲华经乃天音寺无上天书。经题悲华，即慈悲的白莲华之意。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]    一重天    \n减法宝灵气\n减五维属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_1A</Modifier>
+	</Esoterica>
+	<Esoterica Name="Gong_DFBRZJ_1B">
+		<DisplayName>悲华经一层</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>唯有怜惜大千世界的苦难众生</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]    二重天    \n加法宝回灵\n加五维属性\n加潜力[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_1B</Modifier>
+	</Esoterica>
+	<Esoterica Name="Gong_DFBRZJ_1C">
+		<DisplayName>悲华经二层</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>经悲喜，度芳华，断苦缚，可得涅盘</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]    三重天    \n加法宝威力\n大幅加五维\n加法宝冲击抵抗[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_1C</Modifier>
+	</Esoterica>
+	
+	<!-- ==========================技能2========================== -->
+	
+	<Esoterica Name="Gong_DFBRZJ_2A">
+		<DisplayName>无量寿经</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc>佛法普遍万界，众生皆可成佛。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]    一重天    \n减法宝灵气\n减五维属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_2A</Modifier>
+	</Esoterica>
+	<Esoterica Name="Gong_DFBRZJ_2B">
+		<DisplayName>无量寿经一层</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>佛法无边，积无量德行。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]    二重天    \n加法宝回灵\n加五维属性\n加个人灵气[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_2B</Modifier>
+	</Esoterica>
+	<Esoterica Name="Gong_DFBRZJ_2C">
+		<DisplayName>无量寿经二层</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>普万物众生，方可成佛。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]    三重天    \n加法宝威力\n加法宝攻速\n加法宝拖尾长度[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_2C</Modifier>
+	</Esoterica>
+	
+	<!-- ==========================技能3========================== -->
+	
+	<Esoterica Name="Gong_DFBRZJ_3A">
+		<DisplayName>金刚般若波罗蜜多经</DisplayName>
+		<Icon>res/Sprs/ui/icon_peifang</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc>金刚乃最为坚硬的金属，唯有坚硬如金刚者，方可顺利完成修行证道之路。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]    一重天    \n减法宝灵气\n减五维属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_3A</Modifier>
+	</Esoterica>
+	<Esoterica Name="Gong_DFBRZJ_3B">
+		<DisplayName>金刚经小成</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_peifang</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>金刚乃最为坚硬的金属，唯有坚硬如金刚者，方可顺利完成修行证道之路。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]    二重天    \n加法宝回灵\n加五维属性\n加寿命[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_3B</Modifier>
+	</Esoterica>
+	<Esoterica Name="Gong_DFBRZJ_3C">
+		<DisplayName>金刚经大成</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_peifang</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>金刚乃最为坚硬的金属，唯有坚硬如金刚者，方可顺利完成修行证道之路。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]    三重天    \n加法宝威力\n加法宝移速\n加法宝灵活[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_3C</Modifier>
+	</Esoterica>
+	
+	<!-- ==========================技能4========================== -->
+	
+	<Esoterica Name="Gong_DFBRZJ_4A">
+		<DisplayName>妙法莲华经</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc>说一乘圆教，表清净了义，究竟圆满，微妙无上。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]    一重天    \n减法宝灵气\n减五维属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_4A</Modifier>
+	</Esoterica>
+	<Esoterica Name="Gong_DFBRZJ_4B">
+		<DisplayName>妙法莲华经一层</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>不分贫富贵贱，人人皆可成佛。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]    二重天    \n加法宝回灵\n加五维属性\n减技能冷却\n减技能消耗\n减技能吟唱[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_4B</Modifier>
+	</Esoterica>
+	<Esoterica Name="Gong_DFBRZJ_4C">
+		<DisplayName>妙法莲华经二层</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>妙道无穷真心实意性与天合，十方诸真知闻汇聚共和平。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]    三重天    \n加法宝威力\n加法术威力\n加御器极限等级\n加法术极限等级[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_4C</Modifier>
+	</Esoterica>
+	
+	<!-- ==========================技能5========================== -->
+	
+	<Esoterica Name="Gong_DFBRZJ_5A">
+		<DisplayName>佛母大孔雀明王经</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc>能除一切诸毒令毒入地，令我及诸眷属皆得安隐。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]    一重天    \n减法宝威力[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_5A</Modifier>
+	</Esoterica>
+	<Esoterica Name="Gong_DFBRZJ_5B">
+		<DisplayName>明王心经</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>灭一切恶毒，除一切毒类</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]    二重天    \n加法宝威力[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_5B</Modifier>
+	</Esoterica>
+	
+	<!-- ==========================技能6========================== -->
+	
+	<Esoterica Name="Gong_DFBRZJ_6A">
+		<DisplayName>大梵般若咒</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc>大梵般若咒乃是天音寺最具名气的心法。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]    一重天    \n减法术威力[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_6A</Modifier>
+	</Esoterica>
+	<Esoterica Name="Gong_DFBRZJ_6B">
+		<DisplayName>大自在</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>佛法之至高精髓，欲渡人渡自身者。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]    二重天    \n加法术威力[/color][/size]</EffectDesc>
+		<Modifier>Gong_DFBRZJ_6B</Modifier>
+	</Esoterica>
+	
+	<!-- ==========================分割线========================== -->
+	
+	
+	
+</List></Esotericas>

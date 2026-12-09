@@ -1,0 +1,441 @@
+﻿<Esotericas><List>
+	<Esoterica Name="Gong_WuZi_Esoterica_01">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_huti</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Jin</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Modifier>Gong_WuZi_Esoterica_01</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_02">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Jin</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Modifier>Gong_WuZi_Esoterica_02</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_03">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Jin</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Modifier>Gong_WuZi_Esoterica_03</Modifier>
+		<Skills>
+			<li>Gong_WuZi_DamageSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_Prophesy">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res\Sprs\ui\icon_zhoutian01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Prophesy</li>
+			<li>Prophesy_MapStory</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_LingMake">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_lingjing01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Mu</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>LingStoneMake</li>
+			<li>LingCrystalMake</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_FabaoMake">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_peifang</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>无</Desc>
+		<GodSoulCount>8</GodSoulCount>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Modifier>Gong_WuZi_Esoterica_FabaoMake</Modifier>
+		<Spells>
+			<li>Spell_FabaoMake_SuccessRateAddV</li>
+			<li>Spell_FabaoMake_LingInheritRateAddV</li>
+		</Spells>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_Emotion">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res\Sprs\ui\icon_zhufu01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>AbsorbGong_8</li>
+			<li>AbsorbGong_10</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_HealingDamage">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_zaizao01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Healing_Damage</li>
+			<li>BuildBody</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_DanMake">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_liandan</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>无</Desc>
+		<GodSoulCount>8</GodSoulCount>
+		<GLevel>God</GLevel>
+		<Element>Huo</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<EffectDesc></EffectDesc>
+		<Dans>
+			<li>BasePracticeDrug</li>
+			<li>Dan_CureFiveElementDamage</li>
+			<li>Dan_Restore</li>
+			<li>Dan_Happiness</li>
+			<li>Dan_NoHunger</li>
+			<li>Dan_CalmDown</li>
+			<li>Dan_CureJinDamage</li>
+			<li>Dan_CureMuDamage</li>
+			<li>Dan_CureShuiDamage</li>
+			<li>Dan_CureHuoDamage</li>
+			<li>Dan_CureTuDamage</li>
+			<li>Dan_Ling2</li>
+			<li>Dan_PracticeRate</li>
+			<li>Dan_PracticeSpeed</li>
+			<li>Dan_HundredRefine</li>
+			<li>Dan_IncreaseLife1</li>
+			<li>Dan_IncreaseLife2</li>
+			<li>Dan_JingYuan3</li>
+			<li>Dan_Ling3</li>
+		</Dans>
+		<Spells>
+			<li>Spell_DanMake_SuccessRateAddV</li>
+			<li>Spell_DanMake_YieldAddP</li>
+		</Spells>
+		<Modifier>Gong_WuZi_Esoterica_DanMake</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_SoulCrystalPowerUp">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res\Sprs\ui\icon_lingcui01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Tu</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>MakeSoulCrystal</li>
+			<li>SoulCrystalYouPowerUp</li>
+			<li>SoulCrystalLingPowerUp</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_Fengshui">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_yumu01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>PlantGrowUp_Gong9</li>
+			<li>FengshuiItemOpen</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_PrayForWeather">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_quyun01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>PrayForSun</li>
+			<li>PrayForRain</li>
+			<li>BuildRain</li>
+			<li>PrayForRainstorm</li>
+			<li>PrayForFohn</li>
+			<li>PrayForDustStorm</li>
+			<li>PrayForMiasma</li>
+			<li>PrayForLightningStorm</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_ClosedDoor">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res\Sprs\ui\icon_ruding01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>ClosedDoor_Gong1</li>
+			<li>ClosedDoor_Gong4</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_Puppet">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res\Sprs\ui\icon_kuilei01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>BuidPuppet</li>
+			<li>MakePuppet</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_AbsorbLing">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_lingxi01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>AbsorbLing_Aoe</li>
+			<li>AbsorbLing_Live</li>
+			<li>AbsorbLing_Body</li>
+			<li>AbsorbLing_Thing</li>
+			<li>AbsorbLing_Item</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_AbsorbGong">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_dinglu01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>AbsorbGong_1_Gong9</li>
+			<li>AbsorbGong_2_Gong7</li>
+			<li>AbsorbGong_3_Gong11</li>
+			<li>AbsorbGong_4</li>
+			<li>AbsorbGong_5</li>
+			<li>AbsorbGong_6</li>
+			<li>AbsorbGong_7</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_KongZhi">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_tongxiu01</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>LingXiZhou</li>
+			<li>XinYinJue</li>
+			<li>TianMoWu</li>
+			<li>WuYinKeShen</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_Healing">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_zaizaoxingshen01</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Healing_Physique</li>
+			<li>Healing_Intelligence</li>
+			<li>Healing_Charisma</li>
+			<li>Healing_Perception</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_FightSkill_Jin">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_WuZi_FabaoSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_FightSkill_Shui">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_WuZi_HealthSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_FightSkill_Huo">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Huo</Element>
+		<Type>None</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_WuZi_SkillSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_FightSkill_Tu">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Tu</Element>
+		<Type>None</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_WuZi_SheildSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_FightSkill_None">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>Chaos</Element>
+		<Type>None</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Gong_WuZi_DamageSkill2</li>
+		</Skills>
+	</Esoterica> 
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_Mu">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>......</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Mu</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Modifier>Gong_WuZi_Esoterica_Mu</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="Gong_WuZi_Esoterica_Huo">
+		<DisplayName>无</DisplayName>
+		<Hide>1</Hide>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>无</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Huo</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]无[/color][/size]</EffectDesc>
+		<Modifier>Gong_WuZi_Esoterica_Huo</Modifier>	
+	</Esoterica>
+</List></Esotericas>

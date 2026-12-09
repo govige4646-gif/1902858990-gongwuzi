@@ -1,0 +1,330 @@
+﻿<Esotericas><List>
+	<!--<Esoterica Name="DanFang_TongYong">
+		<DisplayName>真丹要略</DisplayName>
+		<Desc>记录修行界常见丹药炼制方法的著作。</Desc>
+		<Element>Jin</Element>
+		<Exp>123</Exp>
+		<EffectDesc>各种强大的功能</EffectDesc>
+		<Skills>
+			<li>TSkillSkill</li>
+		</Skills>
+		<Dans>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+		</Dans>
+		<Places>
+			<li>Place_KunLun1</li>
+		</Places>
+		<Secrets>
+			<li>4</li>
+		</Secrets>
+		<Flags></Flags>
+		<Modifier>Dissatisfaction</Modifier>	
+	</Esoterica> -->
+	<!--==================================================-->
+	<Esoterica Name="GongTJ_Esoterica_1">
+		<DisplayName>云游步</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>融入空气之中，在空气中穿行。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高移动速度\n提高飞剑灵活性[/color][/size] </EffectDesc>
+		<Modifier>GongTJ_Esoterica_1</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_2">
+		<DisplayName>神行术</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>缩地成寸，以为神行。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高历练飞行速度\n大幅提高移动速度[/color][/size] </EffectDesc>
+		<Modifier>GongTJ_Esoterica_2</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_3">
+		<DisplayName>练气还神</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>学会控制周身的毛孔张合，让天地灵气通过气孔进入体内。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高气感\n提高灵气恢复速度\n提高灵气上限[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_3</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_4">
+		<DisplayName>神阙</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>打通神阙穴，提高自身五维，以适应灵气运行。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高五维\n增加寿命[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_4</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_5">
+		<DisplayName>少阳诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>炼化灵气，打通少阳穴，提高自身资质的同时，扩大灵气运行的范围。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高五维\n增加寿命\n大幅提高自然恢复力[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_5</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_6">
+		<DisplayName>气海</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>运用体内灵气突破气海穴，大幅提高体内灵气容量。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高灵气上限[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_6</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_7">
+		<DisplayName>吐纳心法</DisplayName>
+		<Icon>res/Sprs/ui/icon_dinglu01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>降低自身消耗，通过吞吐增加自身对灵气的承载力，提高修炼速度。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高修炼速度\n从根本上大幅提高灵气最大值\n大幅提高灵气恢复速度[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_7</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_8">
+		<DisplayName>青冥诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_huti</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>上至玄冥，舒光耀也。所至高眇不可逮也。将身体修炼成刚，大幅提高了五维，打通了法宝和自身的屏障，融为一体。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高五维\n增加寿命\n大幅提高自然恢复力\n提高修炼速度\n提高法宝灵气值\n提高法宝灵气恢复速度[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_8</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_9">
+		<DisplayName>太极玄清真决</DisplayName>
+		<Icon>res/Sprs/ui/icon_yangshen01</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>16</Difficulty>
+		<Desc>透彻领悟无字天书，已经达到青云祖师青叶子的道行，大幅提高寿命、战斗、御气、法术等，天下已无敌手。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高五维\n大幅增加寿命\n大幅提高自然恢复力\n提高修炼速度\n大幅提高法宝灵气值\n大幅提高法宝灵气恢复速度\n大幅提高战斗技能\n大幅提高法术威力\n大幅降低法术调息间隔\n大幅增加法术速度\n大幅提高灵气护盾效果[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_9</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_10">
+		<DisplayName>北斗心法</DisplayName>
+		<Icon>res/Sprs/ui/icon_dinglu01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>将自身灵气和剑气融合化一，用气包裹剑身，增加杀伤力。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高心境\n提高灵气恢复速度\n增加寿命[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_10</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_11">
+		<DisplayName>意窍</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>印堂穴，打开天目，感知世间万物，能将自身灵气隐藏，不影响实力的情况下，降低自身修为。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]降低道行30点[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_11</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_12">
+		<DisplayName>遁龙诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>青云无上妙法之一，将天地灵气灌注法宝后，挥剑时与空气摩擦产生的噼啪声和电火花就像一只时隐时现的巨大雷龙在穿梭。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝灵气值\n提高法宝灵气恢复速度\n从根本上提高法宝威力\n提高法宝速度\n提高法宝转向速度\n提高法宝拖尾长度\n提高法宝抗击退能力\n提高法宝击退距离[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_12</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_13">
+		<DisplayName>御气</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>摒弃俗世杂念，提高心境，尝试着感悟天地之间存在的灵气，加以利用。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高心境\n提高基础情绪\n提高灵气恢复速度\n增加寿命[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_13</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_14">
+		<DisplayName>中宫</DisplayName>
+		<Icon>res/Sprs/ui/icon_tihu01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>打通中宫穴，让灵气在周身运行十二周天，平复心境的同时，提高修炼速度。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高修炼速度\n提高心境[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_14</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_15">
+		<DisplayName>顶窍</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>天灵盖，调用周身元气聚在天灵盖，大幅增加自身悟性，提高法术威力。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高悟性\n大幅提高法术威力[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_15</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_16">
+		<DisplayName>神窍</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>最难突破的一个穴位，练习后可以打开与万物沟通的通道，为神剑御雷真诀打下基础。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高机缘\n大幅提高灵气护盾效果\n大幅提高法术威力[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_16</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_17">
+		<DisplayName>剑气</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>将体内灵气尝试注入法宝内，让灵气在法宝和自身之间互相循环。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝灵气值\n大幅提高战斗技能[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_17</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_18">
+		<DisplayName>归元剑气</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>将自身灵气和剑气融合化一，用气包裹剑身，增加杀伤力。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力\n大幅提高法宝抗击退能力\n大幅提高法宝转向速度[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_18</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_19">
+		<DisplayName>天诛剑气</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>天机印打开灵气封印，使全部灵气凝聚在剑身，大幅强化战斗能力。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高战斗技能\n大幅提高法术威力\n大幅降低法术调息间隔\n大幅增加法术速度\n大幅提高灵气护盾效果[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_19</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_20">
+		<DisplayName>御剑诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>把精力集中在剑上，进行感召，以心御剑。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高心境\n从根本上提高法宝威力\n从根本上提高法宝速度\n从根本上提高法宝转向速度[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_20</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_21">
+		<DisplayName>玄水诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>用气增强术法威力的口诀。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高秘术威力[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_21</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_22">
+		<DisplayName>破浪决</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>相传能使剑气切开巨浪的口诀，大幅提高法术威力。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法术威力\n大幅降低法术调息间隔\n大幅增加法术速度[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_22</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="GongTJ_Esoterica_23">
+		<DisplayName>天尊法身</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>打开元始天尊创立的阀门，内令自身的潜能不断涌现。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高气感\n大幅提高灵气恢复速度\n从根本上提高灵气上限\n大幅提高战斗技能\n大幅提高法术威力\n大幅降低法术调息间隔\n大幅增加法术速度\n大幅提高灵气护盾效果[/color][/size]</EffectDesc>
+		<Modifier>GongTJ_Esoterica_23</Modifier>	
+	</Esoterica>
+	
+	<!--==================================================-->
+	
+</List></Esotericas>

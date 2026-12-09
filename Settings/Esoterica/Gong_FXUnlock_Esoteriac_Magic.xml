@@ -1,0 +1,27 @@
+﻿<Esotericas><List>
+	<Esoterica Name="Gong_FenXing_Esoterica_Unlock">
+		<DisplayName>窥天道</DisplayName>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<GLevel>God2</GLevel>
+		<Desc>既度天劫，洞彻天道。如炼丹造诣登峰造极，即可领悟窥天道炼制神丹之术。</Desc>
+		<Element>None</Element>
+		<Type>Dan</Type>
+		<EffectDesc>[size=10][color=#D06508]习得 丹方：\n天道神丹[/color][/size]</EffectDesc>
+		<Dans>
+			<li>Dan_TreeEXP</li>
+		</Dans>
+	</Esoterica> 
+	
+	<Esoterica Name="Gong_FenXing_Esoterica1_Unlock">
+		<DisplayName>窃天道</DisplayName>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<GLevel>God2</GLevel>
+		<Desc>既度天劫，洞彻天道。如炼器造诣登峰造极，即可领悟窃天道炼制神器之术。</Desc>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高神器炼成功率\n大幅降低法宝炼制速度[/color][/size]</EffectDesc>
+		<Modifier>God2_Fabao</Modifier>	
+	</Esoterica> 
+</List></Esotericas>

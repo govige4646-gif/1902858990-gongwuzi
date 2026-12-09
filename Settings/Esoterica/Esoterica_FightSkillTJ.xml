@@ -1,0 +1,58 @@
+﻿<Esotericas><List>
+	<!--<Esoterica Name="DanFang_TongYong">
+		<DisplayName>真丹要略</DisplayName>
+		<Desc>记录修行界常见丹药炼制方法的著作。</Desc>
+		<Element>Jin</Element>
+		<Exp>123</Exp>
+		<EffectDesc>[size=10][color=#D06508]各种强大的功能[/color][/size]</EffectDesc>
+		<Skills>
+			<li>TSkillSkill</li>
+		</Skills>
+		<Dans>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+		</Dans>
+		<Places>
+			<li>Place_KunLun1</li>
+		</Places>
+		<Secrets>
+			<li>4</li>
+		</Secrets>
+		<Flags></Flags>
+		<Modifier>Dissatisfaction</Modifier>	
+	</Esoterica> -->
+	<Esoterica Name="FightSkillEsoterica_GongTJ_1">
+		<DisplayName>驭雷术</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhaolei01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>驭使雷电攻击。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：驭雷术[/color][/size]</EffectDesc>
+		<Skills>
+			<li>DamageSkill_GongTJ_1</li>
+		</Skills>
+	</Esoterica> 
+	<Esoterica Name="FightSkillEsoterica_GongTJ_2">
+		<DisplayName>神剑御雷真诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhaolei01</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>18</Difficulty>
+		<Desc>以凡人之身引发天地至威，铺以神兵利刃，引下九天神雷，煌煌天威神力，出招时天惊地动，风云变色。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<Exp>2000</Exp>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：神剑御雷真诀[/color][/size]</EffectDesc>
+		<Skills>
+			<li>DamageSkill_GongTJ_2</li>
+		</Skills>
+	</Esoterica> 
+</List></Esotericas>

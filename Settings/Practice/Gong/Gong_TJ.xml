@@ -1,0 +1,156 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_TJ_None">  
+		<DisplayName>太极玄清道</DisplayName>
+		<Desc>太极玄清道讲究以自身感悟天地之道，引天地灵气入体，从而达到强身健体，延年益寿的功效。是夺天地造化、玄妙无匹的无上道法。</Desc>
+		<SelectDesc>此功法对资质并无要求，但是修炼难度极高，时至今日只有青叶祖师一人登峰造极，相传练到较高境界时，更能以自身驾驭自然之力，借天地之力，诛灭敌人。</SelectDesc>
+		<FiveBaseNeed>3,7,3,3,7</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Hide>1</Hide>
+		<Stages>
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>御气</DisplayName>
+				<Desc>古诗云：我疑此叟犹未化，瞬息御气行九州。</Desc>
+				<Value>5600</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>御气</DisplayName>
+						<Desc>[color=#D06508]\n作为感悟天地的起点，此瓶颈大部分弟子均可轻松突破。\n一旦失败，则需要从头再来。\n概率瓶颈。\n突破失败可能会受伤。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>0.8</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<ResourceCost>
+							<Resource kind="Stage" value="5600"/>
+						</ResourceCost>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+						</Damages>
+						<AddModifier>Gong_Qi</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="4">
+				<DisplayName>玉清道</DisplayName>
+				<Desc>练气。修炼之人，静坐之下，放开心念禁制诸般烦恼，引天地灵气入体行大周天运转，借此与天地一息，进而感悟天地造化。</Desc>
+				<Value>360000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>玉清境一层</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈悟性越低，越难突破。\n突破失败可能会受伤。[/color]</Desc>
+						<CostTime>150</CostTime>
+						<SuccessChange>Intelligence_1_1_3</SuccessChange>
+						<FailedChangeAdd>Intelligence_1_1_10</FailedChangeAdd>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+						</Damages>
+					</Neck>
+					<Neck Location="0.8" Kind="Chance">
+						<DisplayName>玉清境二层</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈根骨越低，越难突破。\n突破失败可能会受伤。[/color]</Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>Physique_1_1_3</SuccessChange>
+						<FailedChangeAdd>Physique_1_1_10</FailedChangeAdd>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+						</Damages>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>玉清境三层</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈神识越低，越难突破。\n一旦失败，则需要从头再来。\n突破失败可能会受伤。[/color]</Desc>
+						<CostTime>250</CostTime>
+						<SuccessChange>Perception_1_1_3</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_10</FailedChangeAdd>
+						<ResourceCost>
+							<Resource kind="Stage" value="72000"/>
+						</ResourceCost>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+						</Damages>
+					</Neck>
+				</Necks>
+			</Stage>	
+			<Stage Name="Stage3" Level="6">
+				<DisplayName>上清道</DisplayName>
+				<Desc>与玉清境一字之差却不可同日而语，非奇才数十年苦心浸淫而不可窥其门径。御物，修仙天地灵气化作自身精气，使用自身精气注入法宝，增强法宝的控制、威力。</Desc>
+				<Value>840000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>上清境一层</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n一旦失败，则需要从头再来。\n此瓶颈悟性越低，越难突破。\n突破失败可能会受伤。[/color]</Desc>
+						<CostTime>250</CostTime>
+						<SuccessChange>Intelligence_1_1_3</SuccessChange>
+						<FailedChangeAdd>Intelligence_1_1_10</FailedChangeAdd>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="1"/>
+						</Damages>
+					</Neck>
+					<Neck Location="0.7" Kind="Chance">
+						<DisplayName>上清境二层</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n一旦失败，则需要从头再来。\n概率瓶颈。\n突破失败可能会受伤。[/color]</Desc>
+						<CostTime>250</CostTime>
+						<SuccessChange>0.3</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="1"/>
+						</Damages>
+					</Neck>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>上清境三层</DisplayName>
+						<Desc>结丹，运用自身造化和天地灵气相融合，凝结成一颗内丹。需要借助天琊神剑精元促成。</Desc>
+						<ItemCost>
+							<Item name="Item_TianYaShenJian"/>
+						</ItemCost>
+						<AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>	
+			<Stage Name="Stage4" Level="9">
+				<DisplayName>太清道</DisplayName>
+				<Desc>登峰造极，相传青云门自创派一来，门下精英无数，而达到太清之境的，也不过寥寥数人。</Desc>
+				<Value>5600000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>太清境一层</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n概率瓶颈。\n突破失败可能会受伤。[/color]</Desc>
+						<CostTime>300</CostTime>
+						<SuccessChange>0.1</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="1"/>
+						</Damages>
+					</Neck>
+					<Neck Location="0.6" Kind="Thunder">
+						<DisplayName>太清境二层</DisplayName>
+						<Desc></Desc>
+						<NeckCountdown>1800</NeckCountdown>
+						<ThunderValue>350000</ThunderValue>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>太清境三层</DisplayName>
+						<Desc></Desc>
+						<NeckCountdown>1800</NeckCountdown>
+						<ThunderValue>600000</ThunderValue>
+						<AddModifier>Gong_Thunder2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			<Stage Name="Stage6" Level="12">
+				<DisplayName>太极玄清道</DisplayName>
+				<Desc>集道法大成，突破此关即可得道成仙。</Desc>
+				<Value>8900000</Value>
+				<Necks>
+					<Neck Location="1" Kind="God">
+						<DisplayName>飞升</DisplayName>
+						<Desc></Desc>
+						<NeckCountdown>30000</NeckCountdown>
+						<ThunderValue>1000000</ThunderValue>
+						<AddModifier>Gong_Thunder3</AddModifier>
+					</Neck>
+					
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

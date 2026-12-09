@@ -1,0 +1,618 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_HunYuanSan" Parent="ToolBase">
+		<Tags>
+		</Tags>
+		<ThingName>混元伞</ThingName>	
+		<MaxStack>1</MaxStack>
+		<TexPath>res\Sprs\object\object_san01</TexPath>
+		<Desc>一把雨伞，撑开时天昏地暗，日月无光，转一转乾坤晃动</Desc> 
+		<Flammability>
+			<Flammability>0.2</Flammability>
+			<FlameSpawnThingDef></FlameSpawnThingDef>
+			<FlameSpawnChance>0</FlameSpawnChance>
+		</Flammability>	
+		
+		<Item Kind="Equipment">
+			<FabaoSuffix>伞</FabaoSuffix>
+			<PhysicalLables>
+				<li>SmallThing</li>
+			</PhysicalLables>	
+			<BeMade>
+				<WorkToMake>250</WorkToMake>
+				<Quality>0</Quality>
+				<ArtDesc></ArtDesc>		
+				<StuffCategories>
+				<Stuff name = "Leather"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+				<Stuff name = "MetalBlock"/>
+				</StuffCategories>
+				<CostStuffCount>4</CostStuffCount>
+			</BeMade> 
+			<Equip>
+				<Modifier>SysTool_HunYuanSan</Modifier>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_LingLongShai" Parent="ToolBase">
+	<Tags>
+	</Tags>
+	<ThingName>玲珑骰</ThingName>
+	<MaxStack>1</MaxStack>
+	<TexPath>res\Sprs\object\object_dice</TexPath>
+	<Desc>玲珑骰子安红豆,入骨相思知不知</Desc>
+	<Flammability>
+		<Flammability>0.2</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+	
+	<Item Kind="Equipment">
+		<FabaoSuffix>骰</FabaoSuffix>
+		<PhysicalLables>
+			<li>SmallThing</li>
+		</PhysicalLables>
+		
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>250</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+		
+			<StuffCategories>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "Wood"/>
+				<Stuff name = "Rock"/>
+				<Stuff name = "Metal"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+		</BeMade> 
+		
+		<Equip>
+			<ToolModifier>SysTool_LingLongShai</ToolModifier>
+		</Equip>
+	</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_HeHuanLing" Parent="ToolBase">
+	<Tags>
+	</Tags>
+	<ThingName>合欢铃</ThingName>
+	<MaxStack>1</MaxStack>
+	<TexPath>res\Sprs\object\object_lingdang01</TexPath>
+	<Desc>原为金铃夫人之物，可将人的三魂七魄生生摄取一魄，护在铃内，让人得以肉身不灭</Desc>
+	<Flammability>
+		<Flammability>0.2</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+	
+	<Item Kind="Equipment">
+		<FabaoSuffix>铃</FabaoSuffix>
+		<PhysicalLables>
+			<li>SmallThing</li>
+		</PhysicalLables>
+		
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>250</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+		
+			<StuffCategories>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "Wood"/>
+				<Stuff name = "Rock"/>
+				<Stuff name = "Metal"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+		</BeMade> 
+		
+		<Equip>
+			<ToolModifier>SysTool_HeHuanLing</ToolModifier>
+		</Equip>
+	</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_XuanHuoJian" Parent="ToolBase">
+	<ThingName>玄火鉴</ThingName>
+	<TexPath>res\Sprs\object\object_fuzhou03a</TexPath>	
+	<Desc>如能真正掌握它的力量用法，可召唤出八荒火龙，焚尽世间万物，再配合在玄火坛中的那个‘八凶玄火法阵’，有毁天灭地的奇威</Desc>
+    <Flammability>
+		<Flammability>0.2</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+
+	<Item Kind="Equipment">
+		<FabaoSuffix>鉴,符,咒</FabaoSuffix>
+		<PhysicalLables>
+			<li>SmallThing</li>
+		</PhysicalLables>
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>250</WorkToMake>
+			<Quality>0</Quality>
+
+			<ArtDesc></ArtDesc><StuffCategories>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "Wood"/>
+				<Stuff name = "Rock"/>
+				<Stuff name = "Metal"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+		</BeMade> 
+		
+		<Equip>
+			<ToolModifier>SysTool_XuanHuoJian</ToolModifier>
+		</Equip>
+	</Item>
+	</ThingDef>
+
+
+	<ThingDef Type="Item" Name="Item_ShiXueZhu" Parent="ToolBase">
+	<Tags>
+	</Tags>
+	<ThingName>噬血珠</ThingName>
+	<MaxStack>1</MaxStack>
+	<TexPath>res\Sprs\object\object_DAdanyao03</TexPath>
+	<Desc>此珠来历不明，嗜食生灵精血，若有生灵活物接近于它，一时三刻便被吸蚀精血而亡</Desc>
+	<Flammability>
+		<Flammability>0.2</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+	
+	<Item Kind="Equipment">
+		<FabaoSuffix>珠,丸,玑</FabaoSuffix>
+		<PhysicalLables>
+			<li>SmallThing</li>
+		</PhysicalLables>
+		
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>250</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+		
+			<StuffCategories>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "Wood"/>
+				<Stuff name = "Rock"/>
+				<Stuff name = "Metal"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+		</BeMade> 
+		
+		<Equip>
+			<ToolModifier>SysTool_ShiXueZhu</ToolModifier>
+		</Equip>
+	</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_TianYaShenJian" Parent="ToolBase">
+	<Tags>
+	</Tags>
+	<ThingName>天琊神剑</ThingName>
+	<MaxStack>1</MaxStack>
+	<TexPath>res\Sprs\object\object_weaponjian01</TexPath>
+	<Desc>传说这法宝乃九天异铁落入凡间，枯心上人在北极冰原偶得，修炼而成</Desc>
+	<Flammability>
+		<Flammability>0.2</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+	
+	<Item Kind="Equipment">
+		<FabaoSuffix>神剑</FabaoSuffix>
+		<PhysicalLables>
+			<li>SmallThing</li>
+		</PhysicalLables>
+		
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>250</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+		
+			<StuffCategories>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "Wood"/>
+				<Stuff name = "Rock"/>
+				<Stuff name = "Metal"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+		</BeMade> 
+		
+		<Equip>
+			<ToolModifier>SysTool_TianYaShenJian</ToolModifier>
+		</Equip>
+	</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_HuPoZhuLing" Parent="ToolBase">
+	<Tags>
+	</Tags>
+	<ThingName>琥珀朱绫</ThingName>
+	<MaxStack>1</MaxStack>
+	<TexPath>res\Sprs\object\object_shoujuan01</TexPath>
+	<Desc>传说这法宝乃九天异铁落入凡间，枯心上人在北极冰原偶得，修炼而成</Desc>
+	<Flammability>
+		<Flammability>0.2</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+	
+	<Item Kind="Equipment">
+		<FabaoSuffix>帕,绢,帛,绫,巾</FabaoSuffix>
+		<PhysicalLables>
+			<li>SmallThing</li>
+		</PhysicalLables>
+		
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>250</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+		
+			<StuffCategories>
+				<Stuff name = "SoulCrystal"/>
+				<Stuff name = "Leather"/>
+			</StuffCategories>
+			<CostStuffCount>3</CostStuffCount>
+		</BeMade> 
+		
+		<Equip>
+			<ToolModifier>SysTool_HuPoZhuLing</ToolModifier>
+		</Equip>
+	</Item>
+	</ThingDef>
+	
+		<ThingDef Type="Item" Name="Item_ZhanLongJian" Parent="WeaponBase">
+	<ThingName>斩龙剑</ThingName>
+	<TexPath>Spr\object\object_ZhanLongJian.png</TexPath>
+	<TexScale>0.8</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>Jin</ElementKind>	
+	<Desc>原主人为正道第一门派青云门不出世的天纵奇才万剑一，现.在为其关门弟子林惊羽持有，即使放眼天下也是品阶极高的法宝，是与天琊神剑齐名的九天神兵。</Desc>
+	<Beauty>15</Beauty>
+	<Rate>12</Rate>
+	<Item Lable="Weapon">
+		<NotRandom>1</NotRandom>	
+		<PhysicalLables>
+			<li>Sharp</li>
+		</PhysicalLables>		
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>12</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_DarksteelBlock" count = "100"/>
+			</CostItems>
+		</BeMade> 
+		<Equip>
+			<Damage>50</Damage>
+			<AttackSpeed>1.5</AttackSpeed>
+			<AttackRange>10</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Jin_ZhanLongSwordLight" Rate="0.3"/>
+				<li PartKind="Flesh" Name="Jin_ZhanLongSwordLight" Rate="0.3"/>
+				<li PartKind="Organ" Name="Jin_ZhanLongSwordLight" Rate="0.4"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <ToolModifier>ShenBing_buff1</ToolModifier>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian6</ModPath>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>100</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>10</Accommodate>
+	</Ling>			
+	</ThingDef>	
+
+	<ThingDef Type="Item" Name="Item_HanBingJian" Parent="WeaponBase">
+	<ThingName>寒冰剑</ThingName>
+	<TexPath>Spr\object\object_HanBingJian.png</TexPath>
+	<TexScale>0.8</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>Shui</ElementKind>	
+	<Desc>龙首峰首徒齐昊采万载冰晶修炼修炼而成，剑体银白，威力绝伦，与齐昊的寒冰仙术配合相得益彰，可凝冰成墙。也是龙首峰流行修炼寒冰仙术和法宝的起因</Desc>
+	<Beauty>15</Beauty>
+	<Rate>12</Rate>
+	<Item Lable="Weapon">
+                <FabaoSuffix>剑</FabaoSuffix>
+		<NotRandom>1</NotRandom>	
+		<PhysicalLables>
+			<li>Sharp</li>
+		</PhysicalLables>		
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>10</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_SilverBlock" count = "200"/>
+			</CostItems>
+		</BeMade> 
+		<Equip>
+			<Damage>200</Damage>
+			<AttackSpeed>1.5</AttackSpeed>
+			<AttackRange>10</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Shui_HanBingJianLight" Rate="0.5"/>
+				<li PartKind="Flesh" Name="Shui_HanBingJianLight" Rate="0.5"/>
+				<li PartKind="Organ" Name="Shui_HanBingJianLight" Rate="0.8"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <ToolModifier>ShenBing_buff1</ToolModifier>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian5</ModPath>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>100</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>10</Accommodate>
+	</Ling>	
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_QiXingJian" Parent="WeaponBase">
+	<ThingName>七星剑</ThingName>
+	<TexPath>Spr\object\object_QiXingJian.png</TexPath>
+	<TexScale>0.8</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>None</ElementKind>	
+	<Desc>乃青云门长门有名神剑，乃青云门掌门道玄传给青云门第一弟子萧逸才，为青云门长门萧逸才法宝。</Desc>
+	<Beauty>15</Beauty>
+	<Rate>12</Rate>
+	<Item Lable="Weapon">
+		<NotRandom>1</NotRandom>	
+		<PhysicalLables>
+			<li>Sharp</li>
+		</PhysicalLables>		
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>10</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_LingStone" count = "100"/>
+			</CostItems>
+		</BeMade> 
+		<Equip>
+			<Damage>50</Damage>
+			<AttackSpeed>1.5</AttackSpeed>
+			<AttackRange>10</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="None_QiXingJianSwordLight" Rate="0.5"/>
+				<li PartKind="Flesh" Name="None_QiXingJianSwordLight" Rate="0.5"/>
+				<li PartKind="Organ" Name="None_QiXingJianSwordLight" Rate="0.8"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <ToolModifier>ShenBing_buff1</ToolModifier>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian7</ModPath>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>100</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>10</Accommodate>
+	</Ling>			
+	</ThingDef>
+		
+	<ThingDef Type="Item" Name="Item_ChiYanJian" Parent="WeaponBase">
+	<ThingName>赤焰神剑</ThingName>
+	<TexPath>Spr\object\object_ChiYanJian.png</TexPath>
+	<TexScale>0.8</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>Huo</ElementKind>	
+	<Desc>青云门大竹峰首座田不易的法宝，威力极大，曾在流坡山大败吸血老妖。。</Desc>
+	<Beauty>15</Beauty>
+	<Rate>12</Rate>
+	<Item Lable="Weapon">
+                <FabaoSuffix>剑</FabaoSuffix>
+		<NotRandom>1</NotRandom>	
+		<PhysicalLables>
+			<li>Sharp</li>
+		</PhysicalLables>		
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>10</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_CopperBlock" count = "100"/>
+			</CostItems>
+		</BeMade> 
+		<Equip>
+			<Damage>50</Damage>
+			<AttackSpeed>1.5</AttackSpeed>
+			<AttackRange>10</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Huo_ChiYanJianBurnL" Rate="0.5"/>
+				<li PartKind="Flesh" Name="Huo_ChiYanJianBurnL" Rate="0.5"/>
+				<li PartKind="Organ" Name="Huo_ChiYanJianBurnL" Rate="0.8"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <ToolModifier>ShenBing_buff1</ToolModifier>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian10</ModPath>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>100</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>10</Accommodate>
+	</Ling>	
+	</ThingDef>
+			
+	<ThingDef Type="Item" Name="Item_ZhanXiangSi" Parent="WeaponBase">
+	<ThingName>斩相思</ThingName>
+	<TexPath>Spr\object\object_ZhanXiangSi.png</TexPath>
+	<TexScale>0.8</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>Tu</ElementKind>	
+	<Desc>斩相思，情难顾，不斩相思不忍顾！九天神品，为万毒门毒神所有，后毒神死，传给秦无炎，威力极大，曾在死亡沼泽一打三不败，为万毒门秦无炎法宝</Desc>
+	<Beauty>15</Beauty>
+	<Rate>12</Rate>
+	<Item Lable="Weapon">
+                <FabaoSuffix>剑</FabaoSuffix>
+		<NotRandom>1</NotRandom>	
+		<PhysicalLables>
+			<li>Sharp</li>
+		</PhysicalLables>		
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>10</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_JadeBlock" count = "100"/>
+			</CostItems>
+		</BeMade> 
+		<Equip>
+			<Damage>50</Damage>
+			<AttackSpeed>1.5</AttackSpeed>
+			<AttackRange>10</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Tu_ZhanXiangSi" Rate="0.5"/>
+				<li PartKind="Flesh" Name="Tu_ZhanXiangSi" Rate="0.5"/>
+				<li PartKind="Organ" Name="Tu_ZhanXiangSi" Rate="0.8"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <ToolModifier>ShenBing_buff1</ToolModifier>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian8</ModPath>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>100</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>10</Accommodate>
+	</Ling>	
+	</ThingDef>
+				
+	<ThingDef Type="Item" Name="Item_ShiHuJian" Parent="WeaponBase">
+	<ThingName>十虎神剑</ThingName>
+	<TexPath>Spr\object\object_ShiHuJian.png</TexPath>
+	<TexScale>0.8</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>Mu</ElementKind>	
+	<Desc>青云门大竹峰第一弟子宋大仁的法宝。</Desc>
+	<Beauty>15</Beauty>
+	<Rate>12</Rate>
+	<Item Lable="Weapon">
+                <FabaoSuffix>剑</FabaoSuffix>
+		<NotRandom>1</NotRandom>	
+		<PhysicalLables>
+			<li>Sharp</li>
+		</PhysicalLables>		
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>10</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_HardWoodBlock" count = "100"/>
+			</CostItems>
+		</BeMade> 
+		<Equip>
+			<Damage>50</Damage>
+			<AttackSpeed>1.5</AttackSpeed>
+			<AttackRange>10</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Mu_ShiHuJian" Rate="0.5"/>
+				<li PartKind="Flesh" Name="Mu_ShiHuJian" Rate="0.5"/>
+				<li PartKind="Organ" Name="Mu_ShiHuJian" Rate="0.8"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <ToolModifier>ShenBing_buff1</ToolModifier>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian9</ModPath>	
+		</Equip>
+		<BeMaterial>   这一栏炼宝后属性加成
+			<NamePrefix>绝世，传世，仙剑</NamePrefix>  炼宝后缀
+			<RateWhenBeMain>15</RateWhenBeMain>  
+			
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>  
+			<BeautyWhenBeMain>150</BeautyWhenBeMain>  
+			<ElementPowerWhenBeMain>50</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+		<Ling>
+		<AddionLing>100</AddionLing>    聚灵
+		<AddionRadius>5</AddionRadius>  聚灵范围
+		<AddionFailing>0.9</AddionFailing>   聚灵速度
+		<AddionFailRadius>1</AddionFailRadius>   
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>10</Accommodate>
+		</Ling>
+	</ThingDef>
+
+</List></ThingDefs>

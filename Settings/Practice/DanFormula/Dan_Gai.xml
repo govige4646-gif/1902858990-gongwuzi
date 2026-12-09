@@ -1,0 +1,18 @@
+<!--丹炉丹方：需求等级、成功率、产量数量-->
+<DanFormulas><List>
+	<!--改命丹-->
+	<Dan Name="Dan_shenxiandan">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_shenxiandan</ItemName>
+		<Level>5</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>3</Count>
+	</Dan>
+	<Dan Name="Dan_shenxiandan2">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_shenxiandan2</ItemName>
+		<Level>5</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>3</Count>
+	</Dan>
+</List></DanFormulas>

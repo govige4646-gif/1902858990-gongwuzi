@@ -1,0 +1,160 @@
+﻿<ModifierDefs><List>
+
+	<Modifier Name="FeatureModifierBase" Type="Normal">
+
+		<DisplayName>ModifierBase for Feature</DisplayName>
+
+		<Desc>特性生成的modifier，系统使用，不要修改</Desc>
+
+		<MaxStack>1</MaxStack>
+
+		<Duration>-1</Duration>
+
+		<Display>0</Display>
+
+	</Modifier>
+ 
+	<Modifier Name="ExperienceModifierBase" Type="Normal">
+
+		<DisplayName>ModifierBase for Experience</DisplayName>
+
+		<Desc>经历生成的modifier，系统使用，不要修改</Desc>
+
+		<MaxStack>1</MaxStack>
+
+		<Duration>-1</Duration>
+
+		<Display>0</Display>
+
+	</Modifier>
+ 
+	
+	
+	<Modifier Name="FeatureModifier_DongShiZhang1" Type="Normal">
+
+		<DisplayName>董事长的激励</DisplayName>
+
+		<Desc>在董事长的注视下，干活更有劲儿了！</Desc>
+
+		<MaxStack>1</MaxStack>
+
+		<Duration>-1</Duration>
+
+		<Display>0</Display>
+
+		<GlobleModifiers>
+
+			<li>FeatureModifier_DongShiZhang2</li>
+
+		</GlobleModifiers>
+
+	</Modifier>
+ 
+	
+	<Modifier Name="FeatureModifier_DongShiZhang2" Type="Normal">
+
+		<DisplayName>董事长的激励</DisplayName>
+
+		<Desc>在董事长的注视下，干活更有劲儿了！</Desc>
+
+		<MaxStack>1</MaxStack>
+
+		<Duration>-1</Duration>
+
+		<Display>1</Display>
+
+		<Properties>
+
+			<li Name="GlobalEfficiency" AddP="0.2"/>
+
+			<li Name="MoveSpeed" AddP="0.2"/>
+
+		</Properties>
+
+	</Modifier>
+	<Modifier Name="ShenBing_buff1" Type="Normal">
+		<DisplayName>诛仙</DisplayName>
+		<Desc>诛仙</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<GlobleModifiers>
+			<li>ShenBing_buff2</li>
+		</GlobleModifiers>
+	</Modifier> 
+	
+	<Modifier Name="ShenBing_buff2" Type="Normal">
+		<DisplayName>诛仙</DisplayName>
+		<Desc>全面加成</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Properties>
+			<li Name="MoveSpeed" AddP="1.5"/>   移动速度
+			<li Name="ComfyTMin" AddV="-8.225"/>    最低温度
+			<li Name="ComfyTMax" AddV="15.555"/>   最高温度
+			<li Name="IntelligenceSkillEXPConstant" AddV="18.885"/>   学习速度
+			<li Name="BaseEmotionAddV" AddV="40"/>   心情值
+			<li Name="MindStateBaseValue" AddV="40"/>  心境值
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1"/>  修炼速度
+			<li Name="NpcLingMaxValue" AddV="500"/>  最大灵力
+			<li Name="NpcLingMaxValue" AddP="5"/>  最大灵力百分比
+                        <li Name="NpcFight_FabaoPowerAddP" AddV="5"/>  法宝伤害
+                        <li Name="NpcFight_ShieldConversionRate" AddV="5"/>  护盾强度加值
+                        <li Name="NpcFight_ShieldConversionRateAddP" AddV="5"/>  护盾强度加成
+                        <li Name="NpcFight_SpellPowerAddP" AddP="5"/>  法术伤害
+			<li Name="LingAbsorbSpeed" AddV="10"/>   灵力吸收速度
+			<li Name="ExperienceFindSpeedAddV" AddV="5"/>  历练探索
+			<li Name="FabaoMake_SuccessRateAddV" AddV="15"/>  炼宝成功率
+			<li Name="
+FabaoMake_QualityAddV" AddV="15"/>  炼宝品阶加值
+			<li Name="FabaoMake_SpeedAddV" AddV="5"/>  炼宝速度 
+			<li Name="FabaoMake_TwelveRateChance" AddV="10"/>  神器加成
+			<li Name="DanMake_SuccessRateAddV" AddV="12"/>  炼丹成功率
+			<li Name="DanMake_YieldAddP" AddV="1.2"/>   炼丹数量
+			<li Name="DanMake_SpeedAddV" AddV="0.5"/>   炼丹速度
+			<li Name="MadeQualityAddValue" AddV="15"/>   手工制作品质
+			<li Name="NpcFight_BaseHitChance" AddV="1.5"/>   战斗命中
+			<li Name="NpcFight_BaseDodgeChance" AddV="1.2"/>  战斗闪避
+			<li Name="PainTolerance" AddV="1.2"/>   疼痛忍耐
+			<li Name="AbilityLvAddV" AddV="-50"/>   道行
+			<li Name="NeckCountdownAddV" AddV="8600"/>   雷劫
+			<li Name="GodPenaltyAddV" AddV="-35"/>   天谴
+			<li Name="ButcherYieldEfficiency" AddP="1.2"/>   屠宰产量
+			<li Name="PlantHarvestYieldEfficiency" AddP="1.2"/>   收获产量
+			<li Name="RecoveryPower" AddV="2"/>    自然恢复力
+                        <li Name="MagicDamageRecoveryPowerAddV" AddV="1.2"/>   内门自然恢复力
+			<li Name="NutritionConsumeConstant" AddP="-0.1"/>  食物消耗速度
+			<li Name="WaterConsumeConstant" AddP="-0.1"/>   饮水消耗速度
+			<li Name="HappyConsumeConstant" AddP="-0.1"/>    娱乐消耗速度
+			<li Name="TreatmentExpectQuality" AddP="0.6"/>    治疗预期	
+			<li Name="TreatSuccessChance" AddP="0.6"/>       治疗成功率
+                        <li Name="NpcFight_FabaoPowerAddP" AddP="5"/>  法宝威力
+                        <li Name="NpcFight_SpellPowerAddP" AddP="5"/>  术法伤害加成
+                        <li Name="NpcFight_FabaoFlySpeedAddP" AddP="2"/>  法宝飞行速度加成
+                        <li Name="NpcFight_FabaoRepelDistanceAddV" AddV="0.5"/> 法宝击退距离加成 
+                        <li Name="NpcFight_FabaoTurnSpeedAddP" AddP="0.5"/>   法宝转向速度加成 
+                        <li Name="NpcFight_SpellLingCostAddP" AddP="-0.5"/>   术法灵气消耗加成 
+                        <li Name="NpcFight_BaseHitChance" AddP="0.5"/>   战斗命中 
+                        <li Name="NpcFight_FabaoTrailingLengthAddP" AddP="3"/>   法宝拖尾长度加成 
+                        <li Name="NpcFight_FabaoLingRecoverAddP" AddP="5"/>   法宝灵气恢复速度加成 
+                        <li Name="NiceDreamHappenPercent" AddP="1"/>  美梦发生几率 
+                        <li Name="MindStateBaseValue" AddV="15"/>   心境的基础值
+                        <li Name="NpcFight_FabaoCoolDownAddP" AddP="0.2"/>  法宝攻击间隔加成
+                        <li Name="NpcFight_FabaoFlySpeedAddP" AddP="1"/>  法宝飞行速度加成
+                        <li Name="NpcFight_SpellLingCostAddP" AddP="-1"/>   术法灵气消耗加成 
+                        <li Name="NpcFight_SpellCastTimeAddP" AddP="0.5"/>   术法吟唱时间加成 
+                        <li Name="NpcFight_SpellCoolDownAddP" AddP="-1"/>   术法冷却时间加成
+                        <li Name="NpcFight_ShieldResistanceToJin" AddP="5"/>   金属性伤害减免
+                        <li Name="NpcFight_ShieldResistanceToMu" AddP="5"/>   木属性伤害减免
+                        <li Name="NpcFight_ShieldResistanceToShui" AddP="5"/>   水属性伤害减免
+                        <li Name="NpcFight_ShieldResistanceToHuo" AddP="5"/>   火属性伤害减免
+                        <li Name="NpcFight_ShieldResistanceToTu" AddP="5"/>   土属性伤害减免
+		</Properties>
+		<Moods>
+			 <li>ShenBing_buff3</li>
+		</Moods>
+	</Modifier> 
+ 	
+</List></ModifierDefs>

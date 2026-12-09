@@ -1,0 +1,129 @@
+<Gongs><List>
+	<Gong Name="Gong_DFBRZJ">
+		<DisplayName>大梵般若真经</DisplayName>
+		<Desc>佛门至高法门--大梵般若，依靠佛法普渡众生。天音寺僧人注重自身修行，以佛门功法强身健体，寂灭入定。天音寺法术以防守见长，佛门真言中蕴涵的力量可以使人固本培元，不受外力所侵害。大慈悲的力量也可以救济世人，恢复气血。当兽妖涂炭生灵的时候，他们更会挺身而出，以佛法降妖除魔。</Desc>
+		<SelectDesc>此功法专注于御敌之术，却多劫难，突破十分艰难，稍有不慎便会身陨道消。是否要选择修习此功法？</SelectDesc>
+		<FiveBaseNeed>1,6,9,-1,2</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>Mu</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Hide>1</Hide>
+		<Stages>
+			<!--练气期-->
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>天音寺一重</DisplayName>
+				<Desc>通过雷劫洗礼并强化自身，直至突破境界。</Desc>
+				<Value>12000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>炼气</DisplayName>
+						<Desc>经雷劫洗礼，从而凝炼佛门气息。</Desc>
+						<ThunderValue>5000</ThunderValue>
+						<NeckCountdown>1200</NeckCountdown>
+					</Neck>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>炼体</DisplayName>
+						<Desc>经雷劫考验，从而突破自身。</Desc>
+						<ThunderValue>7000</ThunderValue>
+						<NeckCountdown>1200</NeckCountdown>
+						<AddModifier>Gong_Qi</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<!--结丹期-->
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>天音寺二重</DisplayName>
+				<Desc>通过雷劫洗礼并强化自身，直至突破境界。</Desc>
+				<Value>18000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>凝气</DisplayName>
+						<Desc>经雷劫洗礼，从而凝炼佛门气息。</Desc>
+						<ThunderValue>9000</ThunderValue>
+						<NeckCountdown>1200</NeckCountdown>
+					</Neck>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>凝丹</DisplayName>
+						<Desc>通过汇聚佛门气息，融会贯通之后结成金丹。</Desc>
+						<AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<!--金丹期-->
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>天音寺三重</DisplayName>
+				<Desc>通过雷劫洗礼并强化自身，直至突破境界。</Desc>
+				<Value>360000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>慈航普度</DisplayName>
+						<Desc>经雷劫洗礼，从而升华阴阳两气。</Desc>
+						<ThunderValue>40000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+					</Neck>
+					<Neck Location="1" Kind="Explore">
+						<DisplayName>入世普法</DisplayName>
+						<Desc>愿我尽未来劫，应有罪苦众生，广设方便，使令解脱</Desc>
+						<ExploreValue>3</ExploreValue>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<!--元神期-->
+			<Stage Name="Stage4" Level="12">
+				<DisplayName>天音寺四重</DisplayName>
+				<Desc>通过雷劫洗礼并强化自身，直至突破境界。</Desc>
+				<Value>1240000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>万丈佛光</DisplayName>
+						<Desc></Desc>
+						<ThunderValue>160000</ThunderValue>
+						<NeckCountdown>6000</NeckCountdown>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>坐地成佛</DisplayName>
+						<Desc></Desc>
+						<ThunderValue>320000</ThunderValue>
+						<NeckCountdown>6000</NeckCountdown>
+						<AddModifier>Gong_Thunder2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage5" Level="12">
+				<DisplayName>天音寺五重</DisplayName>
+				<Desc>通过雷劫洗礼并强化自身，直至突破境界。</Desc>
+				<Value>9240000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>大自在</DisplayName>
+						<Desc></Desc>
+						<ThunderValue>160000</ThunderValue>
+						<NeckCountdown>6000</NeckCountdown>
+						<AddModifier>Gong_Thunder2</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="God">
+						<DisplayName>太古真佛</DisplayName>
+						<Desc></Desc>
+						<ThunderValue>320000</ThunderValue>
+						<NeckCountdown>60000</NeckCountdown>
+						<AddModifier>Gong_Thunder3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

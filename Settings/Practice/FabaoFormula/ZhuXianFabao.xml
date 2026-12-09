@@ -1,0 +1,26 @@
+<FabaoFormulas><List>
+	<!-- 诛仙古剑 -->
+	<Fabao Name="MiBao_ZhuXianGuJian">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_ZhuXianGuJian</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	<!-- 真-玄火鉴 -->
+	<Fabao Name="MiBao_XuanHuoJian">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_XuanHuoJian</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	<!-- 万毒鼎 -->
+	<Fabao Name="MiBao_WanDuDing">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_WanDuDing</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+</List></FabaoFormulas>

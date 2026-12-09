@@ -1,0 +1,63 @@
+<Places><List>
+	
+	<Place Name="Place_QingYunMen_1" Parent="Place_Level1Base">
+		<Location X="1129" Y="400"/>
+		<Scale>0.5</Scale>
+		<Icon>res/Sprs/map/map_shan02</Icon>
+		<DisplayName>青云门</DisplayName>
+		<Desc>修真界正道三大门派之一，青云一脉历史悠久，创派至今已有两千余年，为当今正道之首。青云门下，因为当年青叶祖师在“幻月洞府”中得到古剑“诛仙”，仗之横行天下，几无敌手，众后辈仰慕之余，多半都是修炼仙剑作为法宝。千年之后，剑侠辈出，几乎成了青云门不成文的规矩，便是改名叫青云剑派也无不可。更有开门祖师传下“诛仙剑阵”，威力绝伦。</Desc>
+		<UnLocked>1</UnLocked>
+		<School>10001</School>
+		<Secret>
+			<li Name="Story" Rate="1"/>
+			<li Name="Secret" Rate="1"/>
+		</Secret>
+	</Place>
+	
+	<Place Name="Place_FenXiangGu_1" Parent="Place_Level1Base">
+		<Location X="60" Y="800"/>
+		<Scale>0.5</Scale>
+		<Icon>res/Sprs/map/map_shangu04</Icon>
+		<DisplayName>焚香谷</DisplayName>
+		<Desc>焚香谷势力极大，在修真界中与青云门、天音寺并列三大正道大派。焚香谷在正道诸派之中，来历最是神秘缥缈，最早在一千五百年前，便有这一脉弟子行走天下，若单论渊源，全天下只有青云门和魔教比焚香谷历史更长，连天音寺也不如它。</Desc>
+		<UnLocked>1</UnLocked>
+		<School>10002</School>
+		<Secret>
+			<li Name="Story" Rate="1"/>
+			<li Name="Secret" Rate="1"/>
+		</Secret>
+	</Place>
+	
+	<Place Name="Place_GuiWangZong_1" Parent="Place_Level1Base">
+		<Location X="650" Y="200"/>
+		<Scale>0.5</Scale>
+		<Icon>res/Sprs/map/map_xiepai01</Icon>
+		<DisplayName>鬼王宗</DisplayName>
+		<Desc>鬼王宗为圣教其中一个分支，三百年前上一代鬼王宗主偶然得到了天书第二卷，声名大震，将鬼王宗这一分支发展壮大。</Desc>
+		<UnLocked>1</UnLocked>
+		<School>10003</School>
+		<Secret>
+			<li Name="Story" Rate="1"/>
+			<li Name="Secret" Rate="1"/>
+		</Secret>
+	</Place>
+	
+
+	<Place Name="Place_TianYinSi_1" Parent="Place_Level2Base">
+		<Location X="1620" Y="540"/>
+		<Scale>0.6</Scale>
+		<Icon>res/Sprs/map/map_zhengpai01</Icon>
+		<DisplayName>天音寺</DisplayName>
+		<Desc>天音寺与青云门、焚香谷为正派三大门派。天音寺为佛门修真，修习佛门至高法门——大梵般若，依靠佛法普渡众生。</Desc>
+		<UnLocked>1</UnLocked>
+		<School>10004</School>
+		<Secret>
+			<li Name="Story" Rate="1"/>
+			<li Name="Secret" Rate="1"/>
+		</Secret>
+	</Place>
+	
+	
+	
+	
+</List></Places>

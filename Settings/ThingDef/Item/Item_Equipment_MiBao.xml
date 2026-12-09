@@ -1,0 +1,161 @@
+<ThingDefs><List>
+	<ThingDef Type="Item" Name="MiBaoBase" Parent="ItemBase">
+	
+	<ThingName></ThingName>
+	<MaxStack>1</MaxStack>
+	<TexPath></TexPath>
+	<Desc>Desc.</Desc>
+	<SelectAble>1</SelectAble>
+	<VisualAble>1</VisualAble>
+
+	<Beauty>15</Beauty>
+	<Rate>12</Rate>
+	
+	<Flammability>
+		<Flammability>-10</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+		<BurningPoint>0</BurningPoint>
+	</Flammability>
+	
+	<Item Kind="Equipment" Type="Treasure">
+		<NotRandom>1</NotRandom>
+		<NotFengshuiItem>1</NotFengshuiItem>
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<Quality>100</Quality>
+			<WorkToMake>3000</WorkToMake>
+		</BeMade> 
+		<Rot>
+			<RotSpeed>0</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>
+		
+		<!-- 
+		<Equip>
+			<ToolModifier>Modifier_Item_BossFeng_HuoYu</ToolModifier>
+		</Equip> 
+		-->
+	</Item>
+	
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>0</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	
+	<Element>
+		<Kind>None</Kind>
+		<Value>15</Value>         
+		<Radius>3</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_MiBao_ZhuXianGuJian" Parent="MiBaoBase">
+	<ThingName>诛仙古剑</ThingName>
+	<TexPath>res\Sprs\object_zhengfatianxia\object_PTjian01</TexPath>	
+	<FabaoTexPath>res\Sprs\object_zhengfatianxia\object_JHjian01</FabaoTexPath>	
+	<Desc>此剑是世间传说的第5卷天书，为青云门镇门之宝</Desc>
+	<ElementKind>None</ElementKind>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>Sharp</li>
+			<li>Smooth2</li>
+			<li>Hard2</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMade>
+			<CostItems>
+				<Item name = "Item_MonsterBlood" count = "88"/>
+			</CostItems>
+		</BeMade> 
+		<Fabao>
+		    <ActiveCondition>
+			    <Condition eventid = "KillCount" des = "携带胚胎击杀10个生灵" needcount = "10" />
+			</ActiveCondition>
+			<SpecialAbility>
+			    <Ability Kind="HitCountAddDamage" nParam1="1" sParam1="TheWholeBody" sParam2="FivePoison" Desc="每1次攻击修行者本体，会穿透护盾造成额外伤害。"/>
+			 <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Mu" Desc="对木属性目标伤害加深100%"/>
+			 <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Tu" Desc="对土属性目标伤害加深100%"/>
+			 <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Huo" Desc="对火属性目标伤害加深100%"/>
+			 <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Jin" Desc="对金属性目标伤害加深100%"/>
+			 <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Shui" Desc="对水属性目标伤害加深100%"/>
+			</SpecialAbility>
+		</Fabao>
+	</Item>
+	<Element>
+		<Kind>None</Kind>
+	</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_MiBao_XuanHuoJian" Parent="MiBaoBase">
+	<ThingName>真-玄火鉴</ThingName>
+	<TexPath>res\Sprs\object_zhengfatianxia\object_PTgui01</TexPath>	
+	<FabaoTexPath>res\Sprs\object_zhengfatianxia\object_JHgui01</FabaoTexPath>
+	<Desc>为古巫族最后一代圣女玲珑的法宝，乃古阵法八凶玄火法阵的钥匙，此法宝威力极大，可以召唤出毁灭世间的神兽“八荒火龙”</Desc>
+	<ElementKind>Huo</ElementKind>
+	<Rate>3</Rate>
+	<Item Kind="Equipment">
+		<BeMade>
+			<CostItems>
+				<Item name = "Item_JadeEssence" count = "100"/>
+			</CostItems>
+		</BeMade> 
+		<Fabao>
+		    <ActiveCondition>
+			    <Condition eventid = "SoulCrystal" des = "在正午或者午夜幽粹成功且持续1天" needday = "1" fParam = "1" continuity = "1" tParam = "0,1"  tParam2 = "11,13" tParam3 = "23,24"/>
+			</ActiveCondition>
+			<SpecialAbility>
+			     <Ability Kind="Sync_AddEquptDataModifier" sParam1="Mibao_Longxinyinyanggui" Desc="护体技能提高10"/>
+			 <Ability Kind="LastLingCostPowerUp" nParam1="1000" fParam1="0.5" fParam2="100"  Desc="每消耗1000点灵气，伤害提高50%，最高提高10000%。法宝补充灵气时重置。"/>
+			 <Ability Kind="AtkRateDamageAddp" fParam1="0.5" fParam2="4" nParam1="0" Desc="造成伤害时，有50%的几率造成5倍伤害。"/>
+			</SpecialAbility>
+		</Fabao>
+	</Item>
+	<Element>
+		<Kind>Huo</Kind>
+	</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_MiBao_WanDuDing" Parent="MiBaoBase">
+	<ThingName>万毒鼎</ThingName>
+	<TexPath>res\Sprs\object_zhengfatianxia\object_PTding01</TexPath>
+	<FabaoTexPath>res\Sprs\object_zhengfatianxia\object_JHding01</FabaoTexPath>
+	<Desc>万毒门至宝，其功效不明</Desc>
+	<ElementKind>Mu</ElementKind>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>Blunt</li>
+			<li>Hard2</li>
+			<li>Heavy2</li>
+			<li>GreatThing_Knock</li>
+		</PhysicalLables>
+		<BeMade>
+			<CostItems>
+				<Item name = "Item_LingStone" count = "6666"/>
+			</CostItems>
+		</BeMade> 
+		<Fabao>
+		    <ActiveCondition>
+			    <Condition eventid = "RefiningDan" des = "携带胚胎炼制6炉丹药" needcount = "6" fParam = "1"/>
+			</ActiveCondition>
+			<SpecialAbility>
+			     <Ability Kind="DanCountAddPowerUp" fParam1="0.5" Desc="每服用过一种丹药，威力提高50%。"/>
+			 <Ability Kind="HitAddRecovery" fParam1="0.5"  Desc="造成伤害的50%会补充为法宝自身的灵气。"/>
+			</SpecialAbility>
+		</Fabao>
+	</Item>
+	<Element>
+		<Kind>Mu</Kind>
+	</Element>
+	</ThingDef>
+</List></ThingDefs>

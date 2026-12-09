@@ -1,0 +1,98 @@
+﻿<ModifierDefs><List>
+	<Modifier Name="SysTool_HunYuanSan" Type="Normal">
+		<DisplayName>混元伞</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="HappyConsumeConstant" AddP="-1.2"/>娱乐消耗速度加成
+			<li Name="FatigueConsumeConstant" AddP="-1.2"/>精力消耗
+			<li Name="FatigueRecoveryConstant" AddP="1.2"/>精力补充加成
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="SysTool_LingLongShai" Type="Normal">
+		<DisplayName>玲珑骰</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddP="10"/>灵气吸收速度加成
+			<li Name="NutritionToJingYuanK" AddV="1.2"/>灵气吸收速度加成
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="SysTool_HeHuanLing" Type="Normal">
+		<DisplayName>合欢铃</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MoveSpeed" AddP="1.2"/>移动速度
+			<li Name="RecoveryPower" AddP="3"/>自然恢复力
+            <li Name="WorldMapFlySpeedAddP" AddV="4"/>历练飞行速度加层
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="SysTool_XuanHuoJian" Type="Normal">
+		<DisplayName>玄火鉴</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MoveSpeed" AddP="0.5"/>移动速度
+			<li Name="RecoveryPower" AddP="2"/>自然恢复力
+			<li Name="ComfyTMin" AddV="-999"/>最低舒适温度
+			<li Name="ToleranceTMin" AddV="-999"/>最低极限稳定
+			<li Name="ComfyTMax" AddV="999"/>最高舒适温度
+			<li Name="ToleranceTMax" AddV="999"/>最高极限稳定
+			<li Name="LingAbsorbSpeed" AddP="20"/>灵气吸收速度加成
+			<li Name="NpcLingMaxValue" AddV="5000"/>提高灵气最大值
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="SysTool_ShiXueZhu" Type="Normal">
+		<DisplayName>噬血珠</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MoveSpeed" AddP="1.5"/>移动速度
+			<li Name="RecoveryPower" AddP="-1"/>自然恢复力
+			<li Name="LingAbsorbSpeed" AddP="-20"/>灵气吸收速度加成
+			<li Name="NpcLingMaxValue" AddV="-15000"/>提高灵气最大值
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="SysTool_TianYaShenJian" Type="Normal">
+		<DisplayName>天琊神剑</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MoveSpeed" AddP="1"/>移动速度
+			<li Name="LingAbsorbSpeed" AddP="50"/>灵气吸收速度加成
+			<li Name="NpcLingMaxValue" AddV="10000"/>提高灵气最大值
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="SysTool_HuPoZhuLing" Type="Normal">
+		<DisplayName>琥珀朱绫</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="GlobalEfficiency" AddP="1"/>全局工作速度
+			<li Name="MoveSpeed" AddP="1"/>移动速度
+			<li Name="IntelligenceSkillEXPConstant" AddP="3"/>学习速度
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

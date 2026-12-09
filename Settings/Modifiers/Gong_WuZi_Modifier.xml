@@ -1,0 +1,107 @@
+<ModifierDefs><List>
+	<Modifier Name="Gong_WuZi_Esoterica_01" Type="Normal">
+		<DisplayName>天地灵气</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Skills>
+			<li Name="Qi" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="5000"/>
+			<li Name="NpcLingMaxValue" AddP="5"/>
+			<li Name="LingAbsorbSpeed" AddP="5"/>
+			<li Name="PotentialOfBasepracticeAddValue" AddV="1"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_WuZi_Esoterica_02" Type="Normal">
+		<DisplayName>历练飞剑</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddP="1"/> 
+			<li Name="WorldMapFlySpeedAddP" AddV="10"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_WuZi_Esoterica_03" Type="Normal">
+		<DisplayName>法术</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Skills>
+			<li Name="Fight" Level="20"/>
+			<li Name="Fabao" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="10"/>
+			<li Name="NpcFight_SpellCastTimeAddP" AddP="-0.75"/>
+			<li Name="NpcFight_SpellCoolDownAddP" AddP="-0.75"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="4"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="20"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="Gong_WuZi_Esoterica_FabaoMake" Type="Normal">
+		<DisplayName>炼宝</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="FabaoMake_SpeedAddV" AddV="10"/>
+			<li Name="FabaoMake_SuccessRateAddV" AddV="2"/>
+			<li Name="FabaoMake_LingInheritRateAddV" AddV="2"/>
+			<li Name="FabaoMake_QualityAddV" AddV="1"/>
+			<li Name="FabaoMake_TwelveRateChance" AddP="10"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_WuZi_Esoterica_DanMake" Type="Normal">
+		<DisplayName>天丹</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="DanMake_YieldAddP" AddV="2"/>
+			<li Name="DanMake_SuccessRateAddV" AddV="2"/>
+			<li Name="DanMake_SpeedAddV" AddV="2"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Gong_WuZi_Esoterica_Mu" Type="Normal">
+		<DisplayName>提高炼宝</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,0,0,0</BaseFive>
+		<Skills>
+			<li Name="Manual" Level="20"/>
+			<li Name="Fight" LevelOver="8"/>
+			<li Name="Qi" LevelOver="8"/>
+			<li Name="Fabao" LevelOver="8"/>
+			<li Name="FightSkill" LevelOver="8"/>
+			<li Name="Barrier" LevelOver="8"/>
+			<li Name="Medicine" LevelOver="8"/>
+			<li Name="Manual" LevelOver="8"/>
+			<li Name="Zhen" LevelOver="8"/>
+		</Skills>
+		<Properties>
+			<li Name="MaxAge" AddV="20"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Gong_WuZi_Esoterica_Huo" Type="Normal">
+		<DisplayName>提高炼丹</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,1,0</BaseFive>
+		<Skills>
+			<li Name="FightSkill" Level="20"/>
+			<li Name="Medicine" Level="20"/>
+		</Skills>
+	</Modifier> 
+</List></ModifierDefs>
